@@ -1,0 +1,21 @@
+# Interne Recherche-/Analyse-Dateien (nicht für den Kunden-Rollout bestimmt)
+phase1_analyse.md
+phase2_analyse.md
+phase3_strategie.md
+*_Akquise.md
+Mohr_IT_Unternehmensdossier.md
+docs/
+
+# Bild-Duplikate (Rohdateien, bereits optimiert/verkleinert vorhanden)
+Mohr_IT_Hero_Referenz.png
+assets/logo/it-mark-test.png
+assets/images/blueprint-closeup.jpg
+assets/images/invoice-review.jpg
+assets/images/konstanz-imperia.jpg
+assets/images/team-construction-plans.jpg
+assets/images/warehouse-scanning.jpg
+
+# Sonstiges
+inter_tmp.css
+.DS_Store
+Thumbs.db
